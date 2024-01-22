@@ -12,4 +12,8 @@ The paper describing the GEA pipeline is in preparation. If you use GEA in publi
 The pipeline's progress is written to the console. This is fine for small assembly datasets. For larger or raw datasets, consider using [redirection](https://www.google.com/search?q=unix+redirection) and/or [backgrounding](https://www.google.com/search?q=unix+background+command).
 ## Databases
 The GEA pipeline creates local copies of the databases that it uses to annotate genomes. These are placed in your $HOME/share folder.
-## Results
+## [Results](https://github.com/Phylloxera/GEA-dev/wiki/results)
+The principal output of GEA is the tab-delimited file, results/metadata.txt. Metadata.txt can be opened in Excel. The number of rows corresponds to the number of assemblies annotated and the number of columns is dataset dependent. The annotation quality is expected to improve as the database coverage improves over time.
+## Help
+* To get the GEAbash help message, run the program without any arguments. E.g., $HOME/software/GEAbash
+* To get the geacont help message, run apptainer run-help. E.g., apptainer run-help $HOME/software/geacont
