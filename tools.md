@@ -11,4 +11,5 @@ e. [ResFinder](doi.org/10.1093/jac/dkaa345) v4.3 settings: -acq -c -t 0.9 -l 0.8
 f. [BLAST+](doi.org/10.1186/1471-2105-10-421) v2.12 (blastn) to search against the [5loci database](https://github.com/Phylloxera/5loci) v2023-04-28. Settings: -task megablast -outfmt '6 std'.  
 g. [VirulenceFinder](doi.org/10.1128/jcm.03617-13) v2020-02-06 for _E. coli_. Settings: -mp blastn -t 0.95 -l 0.80  
 h. [Ezclermont](doi.org/10.1099/acmi.0.000143) v0.7 for _E. coli_ with default settings.  
-i. [FimTyper](doi.org/10.1128/jcm.00737-17) v1.1 for _E. coli_. Settings: -k '95.0' -l 0.8
+i. [FimTyper](doi.org/10.1128/jcm.00737-17) v1.1 for _E. coli_. Settings: -k '95.0' -l 0.8  
+j. [stats.sh](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/statistics-guide/) v2020-03-03
