@@ -4,7 +4,7 @@
 ![alt text](https://github.com/Phylloxera/GEA-dev/blob/main/image/resfind.png?raw=true)
 #### Annotation Order
 The number of columns is data-dependent.
-[Download the example metadata results file]() from running the test data specified in the [Manual](https://github.com/Phylloxera/GEA-dev/wiki/UserManual) on January 23, 2024.
+[Download the example metadata results file](https://raw.githubusercontent.com/Phylloxera/GEA-dev/main/example_metadata.txt) from running the test data specified in the [Manual](https://github.com/Phylloxera/GEA-dev/wiki/UserManual) on January 23, 2024.
 1. Summary Statistics (columns 2-17 in example results)  
 a. includes fimH and clermont (_E. coli_ only)
 2. MLST Annotations (columns 18-45)
