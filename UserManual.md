@@ -1,5 +1,5 @@
 ## Citation
-The paper describing the GEA pipeline is in preparation. If you use GEA in published research, cite the GitHub page: https://github.com/Phylloxera/GEA-dev including version and date accessed. It is good practice to cite the [software](https://github.com/Phylloxera/GEA-dev/wiki/tools) wrapped by the GEA pipeline.
+The paper describing the GEA pipeline is [here](https://doi.org/10.1038/s41598-024-63832-z). If you use GEA in published research, cite the GitHub page: https://github.com/Phylloxera/GEA-dev including version and date accessed. It is good practice to cite the [software](https://github.com/Phylloxera/GEA-dev/wiki/tools) wrapped by the GEA pipeline.
 ## Steps to run GEA on example data:
 1. Download the container. E.g., curl -L -O https://github.com/Phylloxera/GEA-dev/releases/download/v0.0.3/geacont.tgz
 2. Extract the container to your $HOME/software directory. E.g., tar -xzvf geacont.tgz -C $HOME/software/
