@@ -1,4 +1,4 @@
-#### GEA wraps the following tools:
+#### GEA v0 wraps the following tools:
 1. Assembly (raw input only).  
 a. [shovill](https://github.com/tseemann/shovill) v1.1.0 settings: --trim  
 b. [SKESA](doi.org/10.1186/s13059-018-1540-z) v2.4.0 default settings. Contigs annotated as 'Circ_' are annotated as plasmids and synthesized across the run to results/skesa_plasmids.fa
@@ -13,3 +13,12 @@ g. [VirulenceFinder](doi.org/10.1128/jcm.03617-13) v2020-02-06 for _E. coli_. Se
 h. [Ezclermont](doi.org/10.1099/acmi.0.000143) v0.7 for _E. coli_ with default settings.  
 i. [FimTyper](doi.org/10.1128/jcm.00737-17) v1.1 for _E. coli_. Settings: -k '95.0' -l 0.8  
 j. [stats.sh](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/statistics-guide/) v2020-03-03
+
+#### v1 adds the following tools:
+1. Pre-assembly
+a. [seqkit](https://github.com/shenwei356/seqkit) v2.1.0. fq2fa, sort, head, and stats tools are used to size select downsample long sequencing reads to retain the longest n reads where n is set by the user. Default 16000
+2. Assembly
+a. [Flye](https://github.com/mikolmogorov/Flye) v2.9.4 settings: --<user specified input type>
+##### v1 upgrades the following tools:
+1. Assembly
+2. Annotation
