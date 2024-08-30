@@ -1,18 +1,19 @@
 #### v0 software
-1. Assembly (raw input only).  
-  a. [shovill](https://github.com/tseemann/shovill) v1.1.0 settings: --trim
-     - [BWA MEM](https://doi.org/10.48550/arXiv.1303.3997)
-     - [FLASh](https://doi.org/10.1093/bioinformatics/btr507)
-     - [KMC](https://doi.org/10.1093/bioinformatics/btx304)
-     - [Lighter](https://doi.org/10.1186/s13059-014-0509-9)
-     - [pigz](https://zlib.net/pigz/)
-     - [Pilon](https://doi.org/10.1371/journal.pone.0112963)
-     - [samclip](https://github.com/tseemann/samclip)
-     - [SAMtools](https://doi.org/10.1093/gigascience/giab008)
-     - [seqtk](https://github.com/lh3/seqtk)
-     - [SPAdes](https://doi.org/10.1089/cmb.2012.0021)
-     - [Trimmomatic](https://doi.org/10.1093/bioinformatics/btu170)
-     - [Velvet](https://doi.org/10.1101/gr.074492.107)  
+1. Assembly (raw input only)  
+a. [shovill](https://github.com/tseemann/shovill) v1.1.0 settings: --trim  
+   - [BWA MEM](https://doi.org/10.48550/arXiv.1303.3997)
+   - [FLASh](https://doi.org/10.1093/bioinformatics/btr507)
+   - [KMC](https://doi.org/10.1093/bioinformatics/btx304)
+   - [Lighter](https://doi.org/10.1186/s13059-014-0509-9)
+   - [pigz](https://zlib.net/pigz/)
+   - [Pilon](https://doi.org/10.1371/journal.pone.0112963)
+   - [samclip](https://github.com/tseemann/samclip)
+   - [SAMtools](https://doi.org/10.1093/gigascience/giab008)
+   - [seqtk](https://github.com/lh3/seqtk)
+   - [SPAdes](https://doi.org/10.1089/cmb.2012.0021)
+   - [Trimmomatic](https://doi.org/10.1093/bioinformatics/btu170)
+   - [Velvet](https://doi.org/10.1101/gr.074492.107)  
+b. [SKESA](https://doi.org/10.1186/s13059-018-1540-z) for determining small novel plasmids  
 2. Annotation (raw input or contig input)  
 a. [PlasmidFinder](https://doi.org/10.1007/978-1-4939-9877-7_20) v2020-02-07 settings: -t 0.9 -l 0.8 -mp blastn  
 b. [MLST](https://doi.org/10.1128/jcm.06094-11) v2023-02-06 default settings (run for both species when the GEAbash -t option is set to both)  
