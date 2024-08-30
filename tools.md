@@ -1,6 +1,6 @@
 #### v0 software:
 1. Assembly (raw input only).  
-a. [shovill](github.com/tseemann/shovill) v1.1.0 settings: --trim
+a. [shovill](github.com/tseemann/shovill) v1.1.0 settings: --trim   
    - [BWA MEM](doi.org/10.48550/arXiv.1303.3997)
    - [FLASh](doi.org/10.1093/bioinformatics/btr507)
    - [KMC](doi.org/10.1093/bioinformatics/btx304)
@@ -12,7 +12,7 @@ a. [shovill](github.com/tseemann/shovill) v1.1.0 settings: --trim
    - [seqtk](github.com/lh3/seqtk)
    - [SPAdes](doi.org/10.1089/cmb.2012.0021)
    - [Trimmomatic](doi.org/10.1093/bioinformatics/btu170)
-   - [Velvet](doi.org/10.1101/gr.074492.107)
+   - [Velvet](doi.org/10.1101/gr.074492.107)  
 b. [SKESA](doi.org/10.1186/s13059-018-1540-z) v2.4.0 default settings. Contigs annotated as 'Circ_' are annotated as plasmids and synthesized across the run to results/skesa_plasmids.fa
 2. Annotation (raw input or contig input)  
 a. [PlasmidFinder](doi.org/10.1007/978-1-4939-9877-7_20) v2020-02-07 settings: -t 0.9 -l 0.8 -mp blastn  
