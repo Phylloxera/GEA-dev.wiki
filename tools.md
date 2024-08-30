@@ -25,7 +25,7 @@ h. [Ezclermont](https://doi.org/10.1099/acmi.0.000143) v0.7 for _E. coli_ with d
 i. [FimTyper](https://doi.org/10.1128/jcm.00737-17) v1.1 for _E. coli_. Settings: -k '95.0' -l 0.8  
 j. [stats.sh](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/statistics-guide/) v2020-03-03
 
-#### v1
+#### v1 changes
 ##### additions
 1. Pre-assembly  
 a. [seqkit](https://doi.org/10.1002/imt2.191) v2.1.0. fq2fa, sort, head, and stats tools are used to size select down sample long sequencing reads to retain the longest n reads where n is set by the user. Default 16000
